@@ -602,10 +602,14 @@ def test_directory_descriptors_are_bounded_and_closed(tmp_path, monkeypatch, fai
             raise OSError('injected fdopen failure')
         return Stream(real_fdopen(*args, **kwargs))
 
-    monkeypatch.setattr(bundles.os, 'open', open_tracked)
-    monkeypatch.setattr(bundles.os, 'close', close_tracked)
-    monkeypatch.setattr(bundles.os, 'fstat', fstat_injected)
-    monkeypatch.setattr(bundles.os, 'fdopen', fdopen_injected)
+    # Isolate injected OS faults to the module under test. Patching the
+    # shared os module also injects failures into pytest's own descriptor
+    # handling, obscuring the assertion about the bundle reader.
+    from types import SimpleNamespace
+    monkeypatch.setattr(bundles, 'os', SimpleNamespace(**{
+        **vars(bundles.os), 'open': open_tracked, 'close': close_tracked,
+        'fstat': fstat_injected, 'fdopen': fdopen_injected,
+    }))
     if failure == 'entry-limit':
         monkeypatch.setattr(bundles, '_MAX_DIRECTORY_ENTRIES', 3)
     if failure is None:

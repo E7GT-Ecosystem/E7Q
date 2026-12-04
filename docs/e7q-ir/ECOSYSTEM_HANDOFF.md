@@ -1,3 +1,7 @@
+> **GGM-first development direction — E7-ECO-DIR-2026-12-04.GGM1.** Read [GGM alignment](../../docs/GGM_ALIGNMENT.md), [native build map](../../docs/GGM_BUILD_MAP.md) and [receiving-AI handoff](../../handoffs/GGM_NEXT_AI.md). The geometry-native development objective governs new research; existing quantum semantics, evidence, backend/API and licence commitments remain unchanged. Historical planning below is superseded where incompatible. Authorised GGM source review is required; no private disclosure or unsupported physical/native quantum claims.
+
+---
+
 # E7Q-IR ecosystem handoff
 
 The quantum direction remains E7Q-IR. The former quantum Fabric is incorporated here; there is no second quantum Fabric roadmap. The authoritative engineering sequence is [BUILD_PLAN.md](BUILD_PLAN.md).
