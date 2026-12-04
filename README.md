@@ -1,3 +1,5 @@
+> **New contributor / AI onboarding:** Read [the owner's original GGM intent](https://github.com/E7GT-Ecosystem/GGM/blob/main/docs/GGM_ORIGINAL_INTENT.md) and this repository's [AI/developer instructions](AGENTS.md) before native development. GGM discovers mathematics from geometry *as though conventional mathematics never existed*; E7GL and product implementations follow GGM, never shape its mathematical laws. All new native work must record geometry-native meaning, representations, evidence and Gate A/B separately. Existing product behaviour, interfaces and safety obligations remain unchanged.
+
 > **GGM-first development direction — E7-ECO-DIR-2026-12-04.GGM1.** Read [GGM alignment](docs/GGM_ALIGNMENT.md), [native build map](docs/GGM_BUILD_MAP.md) and [receiving-AI handoff](handoffs/GGM_NEXT_AI.md). The geometry-native development objective governs new research; existing quantum semantics, evidence, backend/API and licence commitments remain unchanged. Historical planning below is superseded where incompatible. Authorised GGM source review is required; no private disclosure or unsupported physical/native quantum claims.
 
 ---
