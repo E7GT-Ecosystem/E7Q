@@ -61,6 +61,32 @@ def direct(left, right, t):
     result["seconds"] = time.monotonic()-start
     return result
 
+def capture_fresh_baseline(row, source, t, level, log, checkpoint):
+    """Preserve acquired evidence before the bounded ideal-score calculation."""
+    row["source"] = t.capture(source)
+    row["capture_stage"] = "source_captured"
+    row["baseline_console"] = log.getvalue()
+    checkpoint()
+    emitted, counts, opts, elapsed = t.baseline(source, level)
+    # Commit acquired baseline metadata even if emitted serialization fails.
+    row.update(counts=counts, transpile_options=opts, baseline_seconds=elapsed,
+               baseline_console=log.getvalue())
+    row["capture_stage"] = "baseline_returned"
+    row["emitted"] = t.capture(emitted)
+    row["capture_stage"] = "pair_captured"
+    checkpoint()
+    # Do not evaluate the oracle-domain-dependent score in row.update().
+    row["score"] = float(t.metrics.hellinger_fidelity_with_expected(counts, t.ideal_probs(source)))
+    return emitted
+
+def mark_blocked(row, exc):
+    row["status"] = "BLOCKED"
+    row["reason"] = type(exc).__name__ + ": " + str(exc)
+    row["score_published"] = None
+    for arm in ("B", "C"):
+        row.setdefault(arm, {"status": "BLOCKED"})
+        row[arm]["admit"] = False
+
 def main():
     import argparse, contextlib, io, json, os, platform, subprocess, sys, tempfile
     from pathlib import Path
@@ -131,7 +157,7 @@ def main():
     for count,amplitude in [(2,.125),(3,.75)]:
         tasks.extend(("fresh",f"ae-c{count}-a{amplitude}-L{l}",(count,amplitude),l) for l in (1,2))
     for i,(cohort,ident,params,level) in enumerate(tasks):
-        row={"id":ident,"cohort":cohort,"status":"BLOCKED"}
+        row={"id":ident,"cohort":cohort,"status":"BLOCKED","score_published":None}
         report["rows"].append(row)
         if time.monotonic()-start>210:
             row["reason"]="remaining wall budget"; save(); continue
@@ -141,23 +167,25 @@ def main():
                 row.update(source=params["source"],emitted=params["emitted"],score=params["A"]["score"],transpile_options=params["transpile_options"])
             else:
                 log=io.StringIO()
-                with contextlib.redirect_stdout(log),contextlib.redirect_stderr(log):
-                    if ident.startswith("quops"):
-                        seed,depth,kind=params
-                        circuits,info=get_circuits(4,depth,max_circuits=2,num_mirrors=2,seed=seed)
-                        a=circuits["4"]["c1_m1_"+kind]
-                    elif ident.startswith("grover"):
-                        a=GroversSearch(params[0],params[1],1,False)
-                    else:
-                        a=AmplitudeEstimation(1,params[0],params[1]).decompose().decompose().decompose()
-                    b,counts,opts,elapsed=t.baseline(a,level)
-                row.update(parameters=params,level=level,shots=256,seed_simulator=17,source=t.capture(a),emitted=t.capture(b),counts=counts,transpile_options=opts,baseline_seconds=elapsed,baseline_console=log.getvalue(),score=float(t.metrics.hellinger_fidelity_with_expected(counts,t.ideal_probs(a))))
+                row.update(parameters=params, level=level, shots=256, seed_simulator=17,
+                           capture_stage="generation_started")
+                try:
+                    with contextlib.redirect_stdout(log),contextlib.redirect_stderr(log):
+                        if ident.startswith("quops"):
+                            seed,depth,kind=params
+                            circuits,info=get_circuits(4,depth,max_circuits=2,num_mirrors=2,seed=seed)
+                            a=circuits["4"]["c1_m1_"+kind]
+                        elif ident.startswith("grover"):
+                            a=GroversSearch(params[0],params[1],1,False)
+                        else:
+                            a=AmplitudeEstimation(1,params[0],params[1]).decompose().decompose().decompose()
+                        b=capture_fresh_baseline(row,a,t,level,log,save)
+                finally:
+                    row["baseline_console"]=log.getvalue()
             pair(row,a,b,i)
             row["status"]="ASSESSED"
         except Exception as exc:
-            row["reason"]=type(exc).__name__+": "+str(exc)
-            for arm in ("B","C"):
-                row.setdefault(arm,{"status":"BLOCKED","admit":False})
+            mark_blocked(row,exc)
         save()
         print(ident,row.get("oracle",{}).get("status"),[row.get(k,{}).get("status") for k in ("B","C")],row.get("reason",""),flush=True)
     report["elapsed_seconds"]=time.monotonic()-start
