@@ -1,0 +1,220 @@
+{
+  "cases": [
+    {
+      "analytic_key": "H^2 = I; identical maps",
+      "emitted": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+      "emitted_ref": {
+        "length": 89,
+        "media": "application/x-openqasm",
+        "sha256": "9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156"
+      },
+      "expected": "PRESERVED",
+      "id": "P01-HH-I",
+      "source": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+      "source_ref": {
+        "length": 96,
+        "media": "application/x-openqasm",
+        "sha256": "142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5"
+      }
+    },
+    {
+      "analytic_key": "XZX = -Z; global phase -1; exact-phase claim not made",
+      "emitted": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nz q[0];\nmeasure q[0] -> c[0];\n",
+      "emitted_ref": {
+        "length": 88,
+        "media": "application/x-openqasm",
+        "sha256": "edb613155a66072e248a9bbd17460b37f057376027e9c679c87fcca8d7d372cc"
+      },
+      "expected": "PRESERVED",
+      "id": "P02-XZX-Z",
+      "source": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nx q[0];\nz q[0];\nx q[0];\nmeasure q[0] -> c[0];\n",
+      "source_ref": {
+        "length": 104,
+        "media": "application/x-openqasm",
+        "sha256": "8284ba00fe9e9d82fd51e7cd38a9fd6691feeb9cda45c0fe19f23c53fe162fdb"
+      }
+    },
+    {
+      "analytic_key": "Identical H and maps, distinct CRLF bytes",
+      "emitted": "OPENQASM 2.0;\r\ninclude \"qelib1.inc\";\r\nqreg q[1];\r\ncreg c[1];\r\nh q[0];\r\nmeasure q[0] -> c[0];\r\n",
+      "emitted_ref": {
+        "length": 94,
+        "media": "application/x-openqasm",
+        "sha256": "75d6bb3a62507e019dc3e5440cfad7035193f89922443ba397b646edc836fb56"
+      },
+      "expected": "PRESERVED",
+      "id": "P03-CRLF",
+      "source": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nmeasure q[0] -> c[0];\n",
+      "source_ref": {
+        "length": 88,
+        "media": "application/x-openqasm",
+        "sha256": "d8b1ddfdd7ef3f53f221fe5c6849a59e82a633a871a0cf5d439a8b72d9b24ffa"
+      }
+    },
+    {
+      "analytic_key": "I|+>=|+>, Z|+>=|->, overlap 0",
+      "emitted": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nz q[0];\nmeasure q[0] -> c[0];\n",
+      "emitted_ref": {
+        "length": 88,
+        "media": "application/x-openqasm",
+        "sha256": "edb613155a66072e248a9bbd17460b37f057376027e9c679c87fcca8d7d372cc"
+      },
+      "expected": "VIOLATED",
+      "id": "S01-I-Z",
+      "source": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+      "source_ref": {
+        "length": 89,
+        "media": "application/x-openqasm",
+        "sha256": "9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156"
+      },
+      "witness": {
+        "fidelity": 0,
+        "input": [
+          [
+            0.7071067811865476,
+            0
+          ],
+          [
+            0.7071067811865476,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "analytic_key": "Same prefix; q0->c0 vs q0->c1",
+      "emitted": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[2];\ncreg c[2];\nh q[0];\nmeasure q[0] -> c[1];\nmeasure q[1] -> c[0];\n",
+      "emitted_ref": {
+        "length": 110,
+        "media": "application/x-openqasm",
+        "sha256": "000c7db7d8564711764e789bcc820d48dba3cef99996fb7a546a85f6f76f4c6b"
+      },
+      "expected": "MAP_VIOLATED",
+      "id": "S02-map",
+      "source": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[2];\ncreg c[2];\nh q[0];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\n",
+      "source_ref": {
+        "length": 110,
+        "media": "application/x-openqasm",
+        "sha256": "2e07075adae905c20be008db0b594bbbb4880314b54e291d259e5165dbb376af"
+      },
+      "witness": {
+        "emitted_clbit": 1,
+        "qubit": 0,
+        "source_clbit": 0
+      }
+    },
+    {
+      "analytic_key": "I|0>=|0>, X|0>=|1>",
+      "emitted": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nx q[0];\nmeasure q[0] -> c[0];\n",
+      "emitted_ref": {
+        "length": 88,
+        "media": "application/x-openqasm",
+        "sha256": "c845c4d643aeccb8a0c3e8c8cc6e192eca8c9c5c869510d9e2087ebae713bbb2"
+      },
+      "expected": "VIOLATED",
+      "id": "S03-I-X",
+      "source": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+      "source_ref": {
+        "length": 89,
+        "media": "application/x-openqasm",
+        "sha256": "9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156"
+      },
+      "witness": {
+        "fidelity": 0,
+        "input": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "analytic_key": "I|+i>=|+i>, Z|+i>=|-i>, independent alternate witness",
+      "emitted": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nz q[0];\nmeasure q[0] -> c[0];\n",
+      "emitted_ref": {
+        "length": 88,
+        "media": "application/x-openqasm",
+        "sha256": "edb613155a66072e248a9bbd17460b37f057376027e9c679c87fcca8d7d372cc"
+      },
+      "expected": "VIOLATED",
+      "id": "E13-alternate-I-Z",
+      "source": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+      "source_ref": {
+        "length": 89,
+        "media": "application/x-openqasm",
+        "sha256": "9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156"
+      },
+      "witness": {
+        "fidelity": 0,
+        "input": [
+          [
+            0.7071067811865476,
+            0
+          ],
+          [
+            0,
+            0.7071067811865476
+          ]
+        ]
+      }
+    },
+    {
+      "analytic_key": "Same H; analytical counts fixture gives coefficient 1",
+      "emitted": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nmeasure q[0] -> c[0];\n",
+      "emitted_ref": {
+        "length": 88,
+        "media": "application/x-openqasm",
+        "sha256": "d8b1ddfdd7ef3f53f221fe5c6849a59e82a633a871a0cf5d439a8b72d9b24ffa"
+      },
+      "expected": "PRESERVED",
+      "id": "H256",
+      "score_fixture": {
+        "abs_error": 1e-10,
+        "case": "H256",
+        "counts": {
+          "0": 128,
+          "1": 128
+        },
+        "execution_asserted": false,
+        "metric": "squared-bhattacharyya-v1",
+        "probabilities": {
+          "0": 0.5,
+          "1": 0.5
+        },
+        "seed": 17,
+        "shots": 256,
+        "value": 1.0
+      },
+      "source": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nmeasure q[0] -> c[0];\n",
+      "source_ref": {
+        "length": 88,
+        "media": "application/x-openqasm",
+        "sha256": "d8b1ddfdd7ef3f53f221fe5c6849a59e82a633a871a0cf5d439a8b72d9b24ffa"
+      }
+    },
+    {
+      "analytic_key": "reset outside declared unitary domain",
+      "emitted": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nreset q[0];\nmeasure q[0] -> c[0];\n",
+      "emitted_ref": {
+        "length": 92,
+        "media": "application/x-openqasm",
+        "sha256": "4c93cbcc35ad402c105f701750b67d411f914451b1ec415e3a31a8e2108bbfe2"
+      },
+      "expected": "UNSUPPORTED",
+      "id": "O01-reset",
+      "source": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+      "source_ref": {
+        "length": 89,
+        "media": "application/x-openqasm",
+        "sha256": "9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156"
+      }
+    }
+  ],
+  "expectations_scope": "analytic predictions; independent adjudication open; no complete admission packets",
+  "status": "PREPARED_NOT_EXECUTED"
+}

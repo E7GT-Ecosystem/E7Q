@@ -1,0 +1,407 @@
+{
+  "note": "Expected roots are synthetic fixture inputs, not evidence of actual independent custody. Each variant contains exact UTF-8 bytes encoded as JSON strings. None can admit a claim.",
+  "policy_sha256": "268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932",
+  "status": "SYNTHETIC_OFFLINE_BINDING_VECTORS_NOT_EXECUTED",
+  "vectors": [
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434\",\"version\":\"2-draft\"}",
+      "expected": "MATCHED_BINDINGS_WITHHOLD_MISSING_REQUIRED_EVIDENCE",
+      "expected_completion_sha256": "8cebb3ea3e76ccc82221366661629f60e1061213d345c5c2f7d3730bc22fa769",
+      "expected_request_sha256": "7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434",
+      "id": "B00-complete-inventory-missing-evidence",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_NO_REQUEST_ROOT",
+      "expected_completion_sha256": "8cebb3ea3e76ccc82221366661629f60e1061213d345c5c2f7d3730bc22fa769",
+      "expected_request_sha256": null,
+      "id": "E01",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_NO_COMPLETION_ROOT",
+      "expected_completion_sha256": null,
+      "expected_request_sha256": "7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434",
+      "id": "E02",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_OBJECT_MISMATCH",
+      "expected_completion_sha256": "8cebb3ea3e76ccc82221366661629f60e1061213d345c5c2f7d3730bc22fa769",
+      "expected_request_sha256": "7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434",
+      "id": "E03",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n ",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_OMITTED_REQUIRED_ROLE_EVEN_WITH_ROOT",
+      "expected_completion_sha256": "a12d80269d71e2311f83da652d7a6089e8c53efefc915365f4445688275f8a5d",
+      "expected_request_sha256": "7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434",
+      "id": "E06",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"},{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_DUPLICATE_CASE_EVEN_WITH_ROOT",
+      "expected_completion_sha256": "c3bec374e3df2ef1d54b2c894e6a513e481e4b743e772996d01320ff43c26c94",
+      "expected_request_sha256": "7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434",
+      "id": "E07",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_ROLE_SWAP",
+      "expected_completion_sha256": "8cebb3ea3e76ccc82221366661629f60e1061213d345c5c2f7d3730bc22fa769",
+      "expected_request_sha256": "7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434",
+      "id": "E09",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"67673582e9f24f75c4b2190f1f7f94829451b9ea2218a77a0b8b91e68eafd594\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_REQUEST_OMITS_POLICY_ROLE",
+      "expected_completion_sha256": "bb73dc9efb4e2e9cf2627e283a344e9de86bdf78b0a1ee7b9c93fcff99463fb4",
+      "expected_request_sha256": "67673582e9f24f75c4b2190f1f7f94829451b9ea2218a77a0b8b91e68eafd594",
+      "id": "E10",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434\",\"version\":\"2-draft\"}\n",
+      "expected": "WITHHOLD_RAW_COMMITMENT_MISMATCH",
+      "expected_completion_sha256": "8cebb3ea3e76ccc82221366661629f60e1061213d345c5c2f7d3730bc22fa769",
+      "expected_request_sha256": "7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434",
+      "id": "E12",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"ffffffffffffffffffffffffffffffff\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_NONCE_MISMATCH_EVEN_WITH_ROOT",
+      "expected_completion_sha256": "71eda64e9320fb90729693e0e8e3c3d26ecb3d663776aabaead12e5e79e1aae3",
+      "expected_request_sha256": "7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434",
+      "id": "E18",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7c758339aa960be7a3b8ad20a60b2d499f55da41c74db94d5010e0a073d3d275\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_DUPLICATE_JSON_KEY",
+      "expected_completion_sha256": "80de538a9c95b222caee64890014275ce0d95512bcd658e85357fdee41333f1a",
+      "expected_request_sha256": "7c758339aa960be7a3b8ad20a60b2d499f55da41c74db94d5010e0a073d3d275",
+      "id": "E19",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"kind\":\"REQUEST\",\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":104,\"media\":\"application/x-openqasm\",\"sha256\":\"8284ba00fe9e9d82fd51e7cd38a9fd6691feeb9cda45c0fe19f23c53fe162fdb\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":88,\"media\":\"application/x-openqasm\",\"sha256\":\"edb613155a66072e248a9bbd17460b37f057376027e9c679c87fcca8d7d372cc\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P02-XZX-Z\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"2997883e0d5531c45569fd09f6a9b49f2712e1102d970b2585a288016f6be947\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_EXTERNAL_ROOTS_MISMATCH",
+      "expected_completion_sha256": "8cebb3ea3e76ccc82221366661629f60e1061213d345c5c2f7d3730bc22fa769",
+      "expected_request_sha256": "7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434",
+      "id": "E05-full-self-consistent-replacement",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nx q[0];\nz q[0];\nx q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P02-XZX-Z",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nz q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P02-XZX-Z",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":88,\"media\":\"application/x-openqasm\",\"sha256\":\"edb613155a66072e248a9bbd17460b37f057376027e9c679c87fcca8d7d372cc\"},\"id\":\"P02-XZX-Z\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":104,\"media\":\"application/x-openqasm\",\"sha256\":\"8284ba00fe9e9d82fd51e7cd38a9fd6691feeb9cda45c0fe19f23c53fe162fdb\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":104,\"media\":\"application/x-openqasm\",\"sha256\":\"8284ba00fe9e9d82fd51e7cd38a9fd6691feeb9cda45c0fe19f23c53fe162fdb\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":88,\"media\":\"application/x-openqasm\",\"sha256\":\"edb613155a66072e248a9bbd17460b37f057376027e9c679c87fcca8d7d372cc\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P02-XZX-Z\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"2997883e0d5531c45569fd09f6a9b49f2712e1102d970b2585a288016f6be947\",\"version\":\"2-draft\"}",
+      "expected": "MATCHED_BINDINGS_WITHHOLD_MISSING_EVIDENCE_ORIGIN_UNVERIFIED",
+      "expected_completion_sha256": "23a5a454f0a4c90851dccbede875ac0fb015526bd5d94294f10070957e2e2fe2",
+      "expected_request_sha256": "2997883e0d5531c45569fd09f6a9b49f2712e1102d970b2585a288016f6be947",
+      "id": "T01-replaced-both-anchors",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nx q[0];\nz q[0];\nx q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P02-XZX-Z",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nz q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P02-XZX-Z",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":88,\"media\":\"application/x-openqasm\",\"sha256\":\"edb613155a66072e248a9bbd17460b37f057376027e9c679c87fcca8d7d372cc\"},\"id\":\"P02-XZX-Z\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":104,\"media\":\"application/x-openqasm\",\"sha256\":\"8284ba00fe9e9d82fd51e7cd38a9fd6691feeb9cda45c0fe19f23c53fe162fdb\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"},{\"entries\":[{\"ref\":{\"length\":104,\"media\":\"application/x-openqasm\",\"sha256\":\"8284ba00fe9e9d82fd51e7cd38a9fd6691feeb9cda45c0fe19f23c53fe162fdb\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":88,\"media\":\"application/x-openqasm\",\"sha256\":\"edb613155a66072e248a9bbd17460b37f057376027e9c679c87fcca8d7d372cc\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P02-XZX-Z\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"f9d8e726dc313f007067871c11e563a4c9bff6397b557193628c8d86154ab7dc\",\"version\":\"2-draft\"}",
+      "expected": "MATCHED_BINDINGS_WITHHOLD_MISSING_REQUIRED_EVIDENCE",
+      "expected_completion_sha256": "1e53334eed91b0b86219ff81e086ee12d67695394e256f78cd940e66e340fa03",
+      "expected_request_sha256": "f9d8e726dc313f007067871c11e563a4c9bff6397b557193628c8d86154ab7dc",
+      "id": "B01-two-case-missing-evidence",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nx q[0];\nz q[0];\nx q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P02-XZX-Z",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nz q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P02-XZX-Z",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}},{\"claim\":\"STATIC\",\"emitted\":{\"length\":88,\"media\":\"application/x-openqasm\",\"sha256\":\"edb613155a66072e248a9bbd17460b37f057376027e9c679c87fcca8d7d372cc\"},\"id\":\"P02-XZX-Z\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":104,\"media\":\"application/x-openqasm\",\"sha256\":\"8284ba00fe9e9d82fd51e7cd38a9fd6691feeb9cda45c0fe19f23c53fe162fdb\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":97,\"media\":\"application/x-openqasm\",\"sha256\":\"4ca3198b3ceae674fb3b0c6462ed2fc32cbceb454fb327656bf2b8b8b99ba0d3\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"},{\"entries\":[{\"ref\":{\"length\":105,\"media\":\"application/x-openqasm\",\"sha256\":\"99bb34337bbc78a6c2e424e5ea02f1c0c48f7c70393bb61794cb699c2c3afc36\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":88,\"media\":\"application/x-openqasm\",\"sha256\":\"edb613155a66072e248a9bbd17460b37f057376027e9c679c87fcca8d7d372cc\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P02-XZX-Z\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"f9d8e726dc313f007067871c11e563a4c9bff6397b557193628c8d86154ab7dc\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_EXTERNAL_COMPLETION_ROOT_MISMATCH",
+      "expected_completion_sha256": "1e53334eed91b0b86219ff81e086ee12d67695394e256f78cd940e66e340fa03",
+      "expected_request_sha256": "f9d8e726dc313f007067871c11e563a4c9bff6397b557193628c8d86154ab7dc",
+      "id": "E04-coordinated-two-row-rehash",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n ",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nx q[0];\nz q[0];\nx q[0];\nmeasure q[0] -> c[0];\n ",
+          "case": "P02-XZX-Z",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nz q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P02-XZX-Z",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}},{\"claim\":\"STATIC\",\"emitted\":{\"length\":88,\"media\":\"application/x-openqasm\",\"sha256\":\"edb613155a66072e248a9bbd17460b37f057376027e9c679c87fcca8d7d372cc\"},\"id\":\"P02-XZX-Z\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":104,\"media\":\"application/x-openqasm\",\"sha256\":\"8284ba00fe9e9d82fd51e7cd38a9fd6691feeb9cda45c0fe19f23c53fe162fdb\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"score_check\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_POLICY_INVENTORY_MISMATCH",
+      "expected_completion_sha256": "42761d4f7cffc0706dd5f77996600e9edcf5a1b4b6ce2cc218a00eeef149fb59",
+      "expected_request_sha256": "7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434",
+      "id": "E06b-required-role-replaced",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434\",\"version\":\"2-",
+      "expected": "WITHHOLD_RAW_COMMITMENT_MISMATCH",
+      "expected_completion_sha256": "8cebb3ea3e76ccc82221366661629f60e1061213d345c5c2f7d3730bc22fa769",
+      "expected_request_sha256": "7ec4141ebb2204e54a04a5b991666571eaf0c7b2f760954750364b0333669434",
+      "id": "E08-truncated-completion",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"score_check\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"01b4a509a7d290073bb8edfc97a80978ff42c1bd5d3e430108f271a2fd70f41e\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_POLICY_INVENTORY_MISMATCH",
+      "expected_completion_sha256": "ddff776f4a27bfc46ae00e85ab9f1e2dfe363b6d83d31339d3e703f765a0460c",
+      "expected_request_sha256": "01b4a509a7d290073bb8edfc97a80978ff42c1bd5d3e430108f271a2fd70f41e",
+      "id": "E10b-role-replacement-request",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"score_check\"],\"source\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    },
+    {
+      "completion_bytes": "{\"cases\":[{\"entries\":[{\"ref\":{\"length\":96,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"},\"role\":\"source\",\"status\":\"PRESENT\"},{\"ref\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"role\":\"emitted\",\"status\":\"PRESENT\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"source_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"emitted_projection\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"graph\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"direct_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"wrapped_qcec\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"matrix_check\",\"status\":\"MISSING\"},{\"reason\":\"NOT_CAPTURED\",\"role\":\"resource_record\",\"status\":\"MISSING\"}],\"id\":\"P01-HH-I\"}],\"custodian\":\"fixture_custodian\",\"kind\":\"COMPLETION\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"request_sha256\":\"ff4e3db366dd1467c47d96367378ade7eafc8f3613d4f3c804576c4f1b83c6d7\",\"version\":\"2-draft\"}",
+      "expected": "WITHHOLD_STRICT_TYPE",
+      "expected_completion_sha256": "7f5ea3dbbd32ab9ddabfd02d2d57c8db0a3621f3baf3ff489b237027b10fea9a",
+      "expected_request_sha256": "ff4e3db366dd1467c47d96367378ade7eafc8f3613d4f3c804576c4f1b83c6d7",
+      "id": "E19b-bool-byte-length",
+      "objects": [
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nh q[0];\nh q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "source"
+        },
+        {
+          "bytes": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[1];\ncreg c[1];\nid q[0];\nmeasure q[0] -> c[0];\n",
+          "case": "P01-HH-I",
+          "role": "emitted"
+        }
+      ],
+      "request_bytes": "{\"cases\":[{\"claim\":\"STATIC\",\"emitted\":{\"length\":89,\"media\":\"application/x-openqasm\",\"sha256\":\"9a6221d64763d64114efa519503f4eab807103cd97368656a668ddb19da6e156\"},\"id\":\"P01-HH-I\",\"roles\":[\"source\",\"emitted\",\"source_projection\",\"emitted_projection\",\"graph\",\"direct_qcec\",\"wrapped_qcec\",\"matrix_check\",\"resource_record\"],\"source\":{\"length\":true,\"media\":\"application/x-openqasm\",\"sha256\":\"142c8ddc3458d764eedc412d977c442d0e13507184a35e281ab6f8d3869f9ae5\"}}],\"custodian\":\"fixture_custodian\",\"kind\":\"REQUEST\",\"nonce\":\"0123456789abcdef0123456789abcdef\",\"policy_sha256\":\"268909c82a89bc8a51c72fa3b3e60c7e2e09fa104289a2c2e6a7810e83bd4932\",\"relying_party\":\"fixture_relying_party\",\"version\":\"2-draft\"}"
+    }
+  ]
+}
