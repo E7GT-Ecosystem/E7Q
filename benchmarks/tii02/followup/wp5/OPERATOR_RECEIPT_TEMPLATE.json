@@ -1,0 +1,41 @@
+{
+  "schema": "e7q-tii02-wp5-operator-receipt-draft/1",
+  "status": "UNATTESTED_NOT_RUN",
+  "operator": {
+    "attributable_identity_or_private_verification_reference": null,
+    "acceptance": null,
+    "affiliation": null,
+    "conflicts_and_prior_exposure": null,
+    "implementation_or_prior_evidence_contributions": null,
+    "independence_statement": null
+  },
+  "host": {
+    "operator_control_and_distinctness_statement": null,
+    "independent_host_reference_confirmed_out_of_band": null,
+    "fresh_environment_construction_and_package_sources": null,
+    "os_cpu_memory_architecture": null,
+    "dependency_artifact_hashes_or_resolution_limitations": null
+  },
+  "mode": null,
+  "exact_source_commit": null,
+  "exact_qedc_commit": null,
+  "preflight_digest": null,
+  "command_plan_digest": null,
+  "operator_actions": [],
+  "comparison": {
+    "stored_replay_only": null,
+    "fresh_tii01": null,
+    "fresh_phase1": null,
+    "fresh_followup_historical": null,
+    "fresh_tamper_checks_historical": null,
+    "corrected_capture_regression": null,
+    "corrected_full_followup": null,
+    "semantic_mapping_witness_score_and_resource_differences": null,
+    "missing_or_failed_artifacts": null
+  },
+  "artifact_manifest_sha256": null,
+  "deviations_and_blockers": [],
+  "attribution_confirmation": null,
+  "maximum_claim": "No reproduction result until actual independent receipts are reviewed.",
+  "hardware_or_provider_jobs": false
+}
