@@ -1,0 +1,253 @@
+{
+  "runtime": "0.52.0",
+  "qiskit": "2.6.3",
+  "python": "3.12.16",
+  "routes": [
+    {
+      "import": "top-level",
+      "processing_location": "client",
+      "sampler": {
+        "module": "qiskit_ibm_runtime.executor_sampler.sampler",
+        "qualname": "Sampler",
+        "source_sha256": "ebf25c1aab3b4f9e240e0650ff2c8ba0964c71ef1008990d2d18e0559fca1a9b",
+        "run_signature": "(self, pubs: 'Iterable[SamplerPubLike]', *, shots: 'int | None' = None, dry_run: 'bool' = False) -> 'RuntimeJobV2 | LocalRuntimeJob'"
+      },
+      "estimator": {
+        "module": "qiskit_ibm_runtime.executor_estimator.estimator",
+        "qualname": "Estimator",
+        "source_sha256": "7161a01b838cd094433a00b571ef58ae5d96ec57858d2cccd21806f33de3bce3",
+        "run_signature": "(self, pubs: 'Iterable[EstimatorPubLike]', *, precision: 'float | None' = None, dry_run: 'bool' = False) -> 'RuntimeJobV2 | LocalRuntimeJob'"
+      },
+      "cases": [
+        {
+          "kind": "sampler",
+          "mixed": true,
+          "dry_run_requested": false,
+          "state": "REJECTED_BEFORE_INTERCEPT",
+          "calls": [],
+          "error": {
+            "type": "IBMInputValueError",
+            "message": "'All pubs must have the same number of shots. Found: {32, 64}'"
+          },
+          "warnings": [],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "sampler",
+          "mixed": false,
+          "dry_run_requested": true,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": true,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "sampler",
+          "mixed": false,
+          "dry_run_requested": false,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": false,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "estimator",
+          "mixed": true,
+          "dry_run_requested": false,
+          "state": "REJECTED_BEFORE_INTERCEPT",
+          "calls": [],
+          "error": {
+            "type": "IBMInputValueError",
+            "message": "'All pubs must have the same precision. Found: {0.1, 0.2} (possibly via the run provided precision parameter)'"
+          },
+          "warnings": [],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "estimator",
+          "mixed": false,
+          "dry_run_requested": true,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": true,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "estimator",
+          "mixed": false,
+          "dry_run_requested": false,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": false,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        }
+      ]
+    },
+    {
+      "import": "explicit-server",
+      "processing_location": "server",
+      "sampler": {
+        "module": "qiskit_ibm_runtime.server_side.sampler",
+        "qualname": "SamplerV2",
+        "source_sha256": "a1eec29f4657aeb6421fcea4c6a069ee18e38a0604c555bb10ea313f4af64e26",
+        "run_signature": "(self, pubs: 'Iterable[SamplerPubLike]', *, shots: 'int | None' = None, dry_run: 'bool' = False) -> 'RuntimeJobV2'"
+      },
+      "estimator": {
+        "module": "qiskit_ibm_runtime.server_side.estimator",
+        "qualname": "EstimatorV2",
+        "source_sha256": "27b3800f31278123e61b3606d8c068e3049045108c6f96ea584d50f77a1eb3e3",
+        "run_signature": "(self, pubs: 'Iterable[EstimatorPubLike]', *, precision: 'float | None' = None, dry_run: 'bool' = False) -> 'RuntimeJobV2'"
+      },
+      "cases": [
+        {
+          "kind": "sampler",
+          "mixed": true,
+          "dry_run_requested": false,
+          "state": "REJECTED_BEFORE_INTERCEPT",
+          "calls": [],
+          "error": {
+            "type": "ValueError",
+            "message": "Specifying different 'shots' across pubs is not supported. Submit one job for each desired shot count instead. To reduce overhead, Consider submitting these jobs inside a Batch execution mode."
+          },
+          "warnings": [
+            "The SamplerV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_sampler.Sampler` provides a new Sampler implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Sampler` import will be updated to point to the client-side sampler in an upcoming release, with the legacy Sampler being available until the deprecation is completed."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "sampler",
+          "mixed": false,
+          "dry_run_requested": true,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": true,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [
+            "The SamplerV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_sampler.Sampler` provides a new Sampler implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Sampler` import will be updated to point to the client-side sampler in an upcoming release, with the legacy Sampler being available until the deprecation is completed."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "sampler",
+          "mixed": false,
+          "dry_run_requested": false,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": false,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [
+            "The SamplerV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_sampler.Sampler` provides a new Sampler implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Sampler` import will be updated to point to the client-side sampler in an upcoming release, with the legacy Sampler being available until the deprecation is completed."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "estimator",
+          "mixed": true,
+          "dry_run_requested": false,
+          "state": "REJECTED_BEFORE_INTERCEPT",
+          "calls": [],
+          "error": {
+            "type": "ValueError",
+            "message": "Specifying different 'precision' across pubs is not supported. Submit one job for each desired precision instead. To reduce overhead, Consider submitting these jobs inside a Batch execution mode."
+          },
+          "warnings": [
+            "The EstimatorV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_estimator.Estimator` provides a new Estimator implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Estimator` import will be updated to point to the client-side estimator in an upcoming release, with the legacy Estimator being available until the deprecation is completed."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "estimator",
+          "mixed": false,
+          "dry_run_requested": true,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": true,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [
+            "The EstimatorV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_estimator.Estimator` provides a new Estimator implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Estimator` import will be updated to point to the client-side estimator in an upcoming release, with the legacy Estimator being available until the deprecation is completed."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "estimator",
+          "mixed": false,
+          "dry_run_requested": false,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": false,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [
+            "The EstimatorV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_estimator.Estimator` provides a new Estimator implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Estimator` import will be updated to point to the client-side estimator in an upcoming release, with the legacy Estimator being available until the deprecation is completed."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        }
+      ]
+    }
+  ],
+  "provider_jobs": 0,
+  "scope": "local SDK preprocessing only; interception is not provider dry-run acceptance"
+}

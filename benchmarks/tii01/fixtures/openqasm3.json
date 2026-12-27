@@ -1,0 +1,88 @@
+{
+  "specification": "3.1.0",
+  "ast_distribution": "openqasm3==1.0.2",
+  "python_minimum": "3.11",
+  "status": "EXPECTED_ONLY_NO_ADMISSION_IMPLEMENTATION",
+  "fixtures": [
+    {
+      "id": "static",
+      "source": "OPENQASM 3.0;\ninclude \"stdgates.inc\";\nqubit[1] q;\nbit[1] c;\nh q[0];\nc[0] = measure q[0];\n",
+      "expected": "ADMITTED",
+      "sha256": "b7fb46417f9a60c0427528c703f725f4d1bf4540fc6f69ea08138144b0665852",
+      "expected_source_return": "EXACT_UTF8_BYTES"
+    },
+    {
+      "id": "version31",
+      "source": "OPENQASM 3.1;\nqubit q;\n",
+      "expected": "ADMITTED",
+      "sha256": "bb3d24f5b30043f4e4b1cb7bb9631d6d2c1d36ba99edd0d4a69c0315c44a9f7b",
+      "expected_source_return": "EXACT_UTF8_BYTES"
+    },
+    {
+      "id": "missing-version",
+      "source": "qubit q;\n",
+      "expected": "INVALID_INPUT",
+      "sha256": "67cbc697406ae02a410b8ac37ad22971c10e821424d1845b2fe5fed15defa554",
+      "expected_source_return": "EXACT_UTF8_BYTES"
+    },
+    {
+      "id": "wrong-version",
+      "source": "OPENQASM 2.0;\nqubit q;\n",
+      "expected": "INVALID_INPUT",
+      "sha256": "65adc8d055de18a4da1e4c5b6174c08b047e4f5e2d93fde34668c580c4b968cf",
+      "expected_source_return": "EXACT_UTF8_BYTES"
+    },
+    {
+      "id": "uninitialised",
+      "source": "OPENQASM 3.0;\nbit c;\nbit d = c;\n",
+      "expected": "INVALID_INPUT",
+      "sha256": "d02a5a4351c57e03f1608f2a4d0d35d840514b26cb1a418fa3195a7caa49ea65",
+      "expected_source_return": "EXACT_UTF8_BYTES"
+    },
+    {
+      "id": "partially-initialised",
+      "source": "OPENQASM 3.0;\nbit[2] c;\nc[0] = 1;\nbit d = c[1];\n",
+      "expected": "INVALID_INPUT",
+      "sha256": "3948367e269c0206fb35cbc9b2e2350310c49b2d99bd4059747a25acdf8a4e18",
+      "expected_source_return": "EXACT_UTF8_BYTES"
+    },
+    {
+      "id": "initialised",
+      "source": "OPENQASM 3.0;\nbit c = 0;\nbit d = c;\n",
+      "expected": "ADMITTED",
+      "sha256": "7e77fd4651e2257d78c06f1adce4ef95df6514c39f07de0d3b1f7eae495e93e0",
+      "expected_source_return": "EXACT_UTF8_BYTES"
+    },
+    {
+      "id": "timing",
+      "source": "OPENQASM 3.0;\nqubit q;\ndelay[10ns] q;\n",
+      "expected": "UNSUPPORTED_CAPABILITY",
+      "sha256": "7d3707f51c49b1f38b96c8c4d4dd116a8ef09d0b0b1287c59825c14aca34bb56",
+      "expected_source_return": "EXACT_UTF8_BYTES"
+    },
+    {
+      "id": "calibration",
+      "source": "OPENQASM 3.0;\ndefcalgrammar \"openpulse\";\ndefcal x $0 { }\n",
+      "expected": "UNSUPPORTED_CAPABILITY",
+      "sha256": "37285869597195ec2b4a500567c732431d18f27cb72d9932c0c75b70e0fa4b8b",
+      "expected_source_return": "EXACT_UTF8_BYTES"
+    },
+    {
+      "id": "unresolved-include",
+      "source": "OPENQASM 3.0;\ninclude \"unknown.inc\";\n",
+      "expected": "UNSUPPORTED_CAPABILITY",
+      "sha256": "16d418523aa98cf42ca7288e1691f4bc4f20eedf755f82295862bdbd6d0bfcca",
+      "expected_source_return": "EXACT_UTF8_BYTES"
+    },
+    {
+      "id": "source-return",
+      "source": "OPENQASM 3.0;\r\n// preserve whitespace\r\nqubit q;\r\ndelay[10ns] q;  \r\n",
+      "expected": "UNSUPPORTED_CAPABILITY",
+      "sha256": "a5ec8f5714c9905c10b818abb7e8ba580ae2b5bc4ed5cf7d1b67bbe9acf02fd2",
+      "expected_source_return": "EXACT_UTF8_BYTES"
+    }
+  ],
+  "spec_commit": "c717508162a0eac892fa32134716fe77a284e835",
+  "spec_tag": "spec/v3.1.0",
+  "policy": "Explicit 3.0/3.1 declaration required by E7Q profile; undefined classical reads rejected by E7Q admission policy, not necessarily syntax errors. No execution semantics asserted."
+}
