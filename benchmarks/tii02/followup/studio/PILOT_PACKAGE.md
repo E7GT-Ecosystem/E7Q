@@ -128,3 +128,8 @@ not asserted.
 The first saleable proposition is a **conditional, bounded evaluation
 service** after scope, readiness and rights approval, not a sale-ready
 production platform. No new claim of commercial validation.
+
+Owner-only proposed pricing and negotiation worksheet prepared separately
+for approval; no approved fee or offer published. The provisional meeting
+window allows 4–8 weeks of further work (see MALTA_READINESS.md) but does
+not waive M1–M5, independent evidence requirements or licensing approvals.

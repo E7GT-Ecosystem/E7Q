@@ -42,6 +42,9 @@ def main():
             assert packet["row"] == next(r for r in report["rows"] if r["id"] == case["id"])
             page.locator(".case-button").nth(i).click()
             assert page.locator("#caseTitle").inner_text() == case["title"]
+            assert page.locator("#casePosition").inner_text() == f"Case {i+1} of 3"
+            assert page.locator("#prevCase").is_disabled() == (i == 0)
+            assert page.locator("#nextCase").is_disabled() == (i == 2)
             assert ("ADMITTED" if i == 0 else "WITHHELD") in page.locator("#metrics").inner_text()
             page.locator("#verify").click()
             page.wait_for_function("document.getElementById('integrity').textContent.includes('present byte commitments match')")
@@ -51,6 +54,9 @@ def main():
             with page.expect_download() as dw:
                 page.locator("#download").click()
             assert dw.value.path().read_bytes() == case["packet"].encode()
+            with page.expect_download() as checksum:
+                page.locator("#checksum").click()
+            assert checksum.value.path().read_text() == f'{case["packet_sha256"]}  e7q-{case["id"]}-historical.json\n'
             page.locator("#t-evidence").click()
             assert "Original QPY circuit commitments" in page.locator("#content").inner_text()
             if i == 2:
@@ -74,6 +80,10 @@ def main():
             page.locator("#t-pilot").click()
             assert "Production integration" in page.locator("#content").inner_text()
             page.locator("#t-overview").click()
+        page.locator("#prevCase").click()
+        assert page.locator("#caseTitle").inner_text() == payload["cases"][1]["title"]
+        page.locator("#nextCase").click()
+        assert page.locator("#caseTitle").inner_text() == payload["cases"][2]["title"]
         page.locator(".case-button").nth(1).click()
         assert "0.9023" in page.locator("#metrics").inner_text()
         assert "2.499e-33" in page.locator("#content").inner_text()

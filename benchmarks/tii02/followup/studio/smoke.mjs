@@ -20,7 +20,7 @@ class E {
  focus(){}
  click(){return this.events.click?.()??this.onclick?.()}
 }
-const ids=Object.fromEntries(['data','cases','caseTitle','caseCaption','caseSummary','metrics','integrity','content','verify','download'].map(k=>[k,new E()]));
+const ids=Object.fromEntries(['data','cases','caseTitle','caseCaption','caseSummary','metrics','integrity','content','verify','download','checksum','casePosition','prevCase','nextCase','decisionFlow'].map(k=>[k,new E()]));
 ids.data.textContent=data;
 const tabs=['overview','evidence','checkers','limits','pilot'].map(x=>{const e=new E('button');e.dataset.tab=x;return e});
 let saved;
@@ -33,11 +33,15 @@ function find(n,tag){return [...(n.tag===tag?[n]:[]),...n.children.flatMap(x=>fi
 for(const [i,c] of cases.entries()){
  ids.cases.children[i].click();
  assert.equal(ids.caseTitle.textContent,c.title);
+ assert.equal(ids.casePosition.textContent,"Case "+(i+1)+" of 3");
+ assert.equal(ids.prevCase.disabled,i===0);assert.equal(ids.nextCase.disabled,i===2);
+ assert(ids.decisionFlow.textContent.includes(i===0?"ADMITTED":"WITHHELD"));
  assert(ids.metrics.textContent.includes(i===0?'ADMITTED':'WITHHELD'));
  await ids.verify.click();
  assert(ids.integrity.textContent.includes(i<2?'5/5 present byte commitments match':'1/1 present byte commitments match'));
  if(i===2)assert(ids.integrity.textContent.includes('circuit bytes missing'));
  ids.download.click();assert.equal(await saved.text(),c.packet);assert.equal(hash(c.packet),c.packet_sha256);
+ ids.checksum.click();assert.equal(await saved.text(),c.packet_sha256+"  e7q-"+c.id+"-historical.json\n");
  tabs[1].click();assert(ids.content.textContent.includes('Original QPY circuit commitments'));
  tabs[2].click();
  if(i<2){
@@ -52,4 +56,5 @@ for(const [i,c] of cases.entries()){
  tabs[4].click();assert(ids.content.textContent.includes('Blocked'));
  tabs[0].click();
 }
+ids.prevCase.click();assert.equal(ids.caseTitle.textContent,cases[1].title);ids.nextCase.click();assert.equal(ids.caseTitle.textContent,cases[2].title);
 console.log('PASS: 3 case selections, browser-API digest computations, byte-identical download payloads, 2 complete receipt parity checks, all 5 views (DOM stub; not browser layout).');

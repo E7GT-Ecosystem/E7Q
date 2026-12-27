@@ -51,3 +51,9 @@ Planned commercial pilot package in PILOT_PACKAGE.md and meeting walkthrough
 in MEETING_RUNBOOK.md. No offer issued, no payment or binding terms, no named
 customer, official approval, integration, or certification. WP1-B production
 hold remains; WP2-B, WP5 and VQ-01 independent. PR #103 draft/unmerged.
+
+Rehearsal iteration: case navigation, evidence-chain display and checksum
+sidecar. Full browser QA still open (see PREPARATION_CHECKS.md).
+MALTA_READINESS.md records the provisional rolling 4–8 week plan.
+Commercial financial terms are owner-approval material, held separately
+from this public repository.

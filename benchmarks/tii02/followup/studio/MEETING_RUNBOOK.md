@@ -63,3 +63,16 @@ scope and commercial approvals only if interested.
 Do not infer government endorsement, policy requirements or intent to buy
 from a meeting. Record agreed next steps and consent before collecting
 data. Commercial validation remains a hypothesis.
+
+## Refined rehearsal controls and schedule
+
+Previous/Next resets to the Overview for a clear three-case sequence;
+direct sidebar selection also resets the case and moves focus to the
+selected button. The evidence-chain strip states recorded status or missing
+artifacts, never a live gate. Download the matching SHA-256 sidecar and
+JSON, then verify using an independent local SHA-256 tool. Embedded
+checksums are not proof of source authenticity. On the meeting laptop
+test at projector resolution and 125% zoom, keyboard-only tab navigation,
+readable mobile stacking, all downloads and the explicit blocked case;
+print an Overview fallback. Record browser edition and exact commit.
+See MALTA_READINESS.md for rolling 4–8 week targets, contingent on gates.
