@@ -94,4 +94,4 @@ and no external reviewer. The richer retained provenance is inspectable,
 but incremental usefulness, cost-effectiveness and broader product
 assurance proposition remain unvalidated. Grover defect reproduction
 remains open; no prevalence, hardware fidelity, performance advantage,
-independent scientific replication, GGM correspondence, or release claim.
+independent scientific replication, or release claim.

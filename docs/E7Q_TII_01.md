@@ -6,12 +6,8 @@ No existing open PR is superseded. No release, merge, or paid execution.
 
 ## Alignment before implementation
 
-Read AGENTS, GOVERNANCE, CONTRIBUTING, GGM alignment/build/handoff,
-ECOSYSTEM_DIRECTION, KERNEL_ALIGNMENT and IR build plan. Read the owner
-intent from GGM and central onboarding (Git blob IDs
-48c3105ac56076314c7599cc2ee23e59ab14e4e3 and
-f87c01ffe3f8a518f53bf5ea193d3a81be94d085). These are onboarding pins, not
-mathematical law dependencies. Do not copy private source.
+Read AGENTS, GOVERNANCE, CONTRIBUTING, ECOSYSTEM_DIRECTION,
+KERNEL_ALIGNMENT and IR build plan. Do not copy private source.
 New planning uses supplied v0.15-experimental-MSC1 canonical reference
 SHA-256 5b1e9913cf24b80612f81014b8cc7efc7574d43402a2a188a17daa096c0c621a;
 implementation remains at repository's v0.12.1/RGP2 pin. No repin.
@@ -24,20 +20,12 @@ Source vs representation, explicit preservation/loss, criterion-bound
 equivalence, ordered receipts and bounded claims are operational here;
 not full kernel/profile conformance.
 
-## Geometry-Native Intent Check / future Q-N2 obligation
+## Quantum-operation preservation control
 
-This is external conventional quantum engineering, not geometric discovery.
-No native entity, law or GGM theorem is asserted; Gate A and Gate B not
-requested or achieved. Independent Civilisation Test and Foundational
-Feasibility Principle remain unaffected: provider semantics cannot dictate
-GGM ontology. A future bridge must pin admitted GGM laws, specify domain,
-source and target operations, a correspondence map and independently checked
-commuting operation law, with limitations and projection-disabled native
-meaning. Retain the QED-C source/emitted pair and its witness as a negative
-control; the bridge must not identify the two if their quantum operations
-differ. Equal distributions on even every computational basis input are
-insufficient: I and Z have identical basis probabilities, but differ on
-|+>. No provider interface or quantum result can promote GGM research.
+Equal distributions on computational-basis inputs are insufficient to
+establish operation equivalence: I and Z have identical basis probabilities,
+but differ on |+>. Retain the synthetic phase control and independently
+checked witness solely as quantum-assurance evidence.
 
 ## Cohort and gates
 
