@@ -1,0 +1,69 @@
+{
+  "report_sha256": "4ba1276a83d47dfb826ad3a749bebb1b4767ef012a87d13a5f26c4c8ff80a3b8",
+  "checks": [
+    {
+      "id": "quops-c1_m1_br-L1",
+      "oracle": "PASS",
+      "native": "UNSUPPORTED",
+      "qcec": "PASS",
+      "match": true
+    },
+    {
+      "id": "quops-c1_m1_br-L2",
+      "oracle": "FAIL",
+      "native": "UNSUPPORTED",
+      "qcec": "FAIL",
+      "match": true
+    },
+    {
+      "id": "quops-c1_m1_rr-L1",
+      "oracle": "PASS",
+      "native": "UNSUPPORTED",
+      "qcec": "PASS",
+      "match": true
+    },
+    {
+      "id": "quops-c1_m1_rr-L2",
+      "oracle": "FAIL",
+      "native": "UNSUPPORTED",
+      "qcec": "FAIL",
+      "match": true
+    },
+    {
+      "id": "grover-0-L1",
+      "oracle": "PASS",
+      "native": "UNSUPPORTED",
+      "qcec": "PASS",
+      "match": true
+    },
+    {
+      "id": "grover-0-L2",
+      "oracle": "PASS",
+      "native": "UNSUPPORTED",
+      "qcec": "PASS",
+      "match": true
+    },
+    {
+      "id": "ae-0.5-L1",
+      "oracle": "PASS",
+      "native": "UNSUPPORTED",
+      "qcec": "PASS",
+      "match": true
+    },
+    {
+      "id": "ae-0.5-L2",
+      "oracle": "FAIL",
+      "native": "UNSUPPORTED",
+      "qcec": "FAIL",
+      "match": true
+    },
+    {
+      "id": "synthetic-phase",
+      "oracle": "FAIL",
+      "native": "FAIL",
+      "qcec": null,
+      "match": true
+    }
+  ],
+  "scope": "fresh local venv, stored QPY and decisive route replay; no independent host"
+}

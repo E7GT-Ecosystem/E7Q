@@ -1,0 +1,143 @@
+{
+  "runtime": "0.50.0",
+  "qiskit": "2.6.3",
+  "python": "3.12.16",
+  "routes": [
+    {
+      "import": "top-level",
+      "processing_location": "server",
+      "sampler": {
+        "module": "qiskit_ibm_runtime.sampler",
+        "qualname": "SamplerV2",
+        "source_sha256": "cc9bb1c0f457acc4736d562e41ec0808f3fd52440d86ba6ca595d528b7165ba6",
+        "run_signature": "(self, pubs: 'Iterable[SamplerPubLike]', *, shots: 'int | None' = None, dry_run: 'bool' = False) -> 'RuntimeJobV2'"
+      },
+      "estimator": {
+        "module": "qiskit_ibm_runtime.estimator",
+        "qualname": "EstimatorV2",
+        "source_sha256": "6b83f7cc5e19e51e6e3b010f87df06ff184bf9d0675bb368dcf17f51cde46719",
+        "run_signature": "(self, pubs: 'Iterable[EstimatorPubLike]', *, precision: 'float | None' = None, dry_run: 'bool' = False) -> 'RuntimeJobV2'"
+      },
+      "cases": [
+        {
+          "kind": "sampler",
+          "mixed": true,
+          "dry_run_requested": false,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": false,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [
+            "The SamplerV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_sampler.Sampler` provides a new Sampler implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Sampler` import will be updated to point to the client-side sampler in an upcoming release, with the legacy Sampler being available until the deprecation is completed.",
+            "Specifying different 'shots' across pubs is deprecated as of qiskit-ibm-runtime 0.48.0 and will be removed no sooner than 3 months after the release date. Submit one job for each desired shot count instead. To reduce overhead, Consider submitting these jobs inside a Batch execution mode."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "sampler",
+          "mixed": false,
+          "dry_run_requested": true,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": true,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [
+            "The SamplerV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_sampler.Sampler` provides a new Sampler implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Sampler` import will be updated to point to the client-side sampler in an upcoming release, with the legacy Sampler being available until the deprecation is completed."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "sampler",
+          "mixed": false,
+          "dry_run_requested": false,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": false,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [
+            "The SamplerV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_sampler.Sampler` provides a new Sampler implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Sampler` import will be updated to point to the client-side sampler in an upcoming release, with the legacy Sampler being available until the deprecation is completed."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "estimator",
+          "mixed": true,
+          "dry_run_requested": false,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": false,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [
+            "The EstimatorV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_estimator.Estimator` provides a new Estimator implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Estimator` import will be updated to point to the client-side estimator in an upcoming release, with the legacy Estimator being available until the deprecation is completed.",
+            "Specifying different 'precision' across pubs is deprecated as of qiskit-ibm-runtime 0.48.0 and will be removed no sooner than 3 months after the release date. Submit one job for each desired precision instead. To reduce overhead, Consider submitting these jobs inside a Batch execution mode."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "estimator",
+          "mixed": false,
+          "dry_run_requested": true,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": true,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [
+            "The EstimatorV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_estimator.Estimator` provides a new Estimator implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Estimator` import will be updated to point to the client-side estimator in an upcoming release, with the legacy Estimator being available until the deprecation is completed."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        },
+        {
+          "kind": "estimator",
+          "mixed": false,
+          "dry_run_requested": false,
+          "state": "REACHED_INTERCEPT",
+          "calls": [
+            {
+              "dry_run": false,
+              "execution": "NOT_SUBMITTED"
+            }
+          ],
+          "error": null,
+          "warnings": [
+            "The EstimatorV2 class is deprecated as of qiskit-ibm-runtime 0.50.0 and will be removed no sooner than 3 months after the release date. `qiskit_ibm_runtime.executor_estimator.Estimator` provides a new Estimator implementation that runs all the pre- and post-processing in the client side. The top-level `qiskit_ibm_runtime.Estimator` import will be updated to point to the client-side estimator in an upcoming release, with the legacy Estimator being available until the deprecation is completed."
+          ],
+          "validation": "NOT_VALIDATED",
+          "execution": "NOT_SUBMITTED",
+          "retrieval": "NOT_RETRIEVED"
+        }
+      ]
+    }
+  ],
+  "provider_jobs": 0,
+  "scope": "local SDK preprocessing only; interception is not provider dry-run acceptance"
+}
