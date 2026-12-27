@@ -1,0 +1,36 @@
+{
+  "scope": "one fresh subprocess per entrypoint, simulated __mp_main__ import only",
+  "command": "import runpy,sys,time,json; t=time.monotonic(); runpy.run_path(sys.argv[1],run_name='__mp_main__'); print(json.dumps(dict(import_seconds=time.monotonic()-t, loaded={k:k in sys.modules for k in ('qiskit','numpy','qedcbench','run','run_phase1')})))",
+  "rows": [
+    {
+      "file": "run_phase1.py",
+      "sha256": "aaa9f60110c5820f75e8495e43675a973e261156db61ead53c0846df6ecec7cb",
+      "wall_seconds": 3.6541305579994514,
+      "stdout": "{\"import_seconds\": 2.698458557999402, \"loaded\": {\"qiskit\": true, \"numpy\": true, \"qedcbench\": true, \"run\": true, \"run_phase1\": false}}\n",
+      "stderr": "",
+      "import_seconds": 2.698458557999402,
+      "loaded": {
+        "qiskit": true,
+        "numpy": true,
+        "qedcbench": true,
+        "run": true,
+        "run_phase1": false
+      }
+    },
+    {
+      "file": "run_overhead.py",
+      "sha256": "fe9feb1d27623fe1994fa97f622c5c243890fd2af799f01d44035dc35be2d951",
+      "wall_seconds": 0.14185584200095036,
+      "stdout": "{\"import_seconds\": 0.019834778999211267, \"loaded\": {\"qiskit\": false, \"numpy\": false, \"qedcbench\": false, \"run\": false, \"run_phase1\": false}}\n",
+      "stderr": "",
+      "import_seconds": 0.019834778999211267,
+      "loaded": {
+        "qiskit": false,
+        "numpy": false,
+        "qedcbench": false,
+        "run": false,
+        "run_phase1": false
+      }
+    }
+  ]
+}
