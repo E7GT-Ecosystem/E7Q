@@ -1,0 +1,95 @@
+{
+  "complete_terminal_map": true,
+  "criterion": "e7q.ir.qcec-numerical-global-phase",
+  "criterion_version": "1",
+  "limits": {
+    "cases": 4,
+    "json_depth": 32,
+    "json_nodes": 100000,
+    "object_bytes": 1048576,
+    "objects": 64,
+    "operations_per_pair_member": 2048,
+    "qubits": 4,
+    "relations": 128,
+    "simultaneous_workers": 1,
+    "total_bytes": 16777216,
+    "whole_seconds": 30,
+    "worker_RLIMIT_AS_bytes": 2147483648,
+    "worker_backend_seconds": 5,
+    "worker_parent_seconds": 5
+  },
+  "numerical": {
+    "indeterminate_upper": 1e-06,
+    "matrix_pass": 1e-08,
+    "phase_trace_min": 1e-12,
+    "qcec_fidelity_threshold": 1e-08,
+    "qcec_numerical_tolerance": 2.2737367544323206e-13,
+    "qcec_parallel": false,
+    "qcec_seed": 0,
+    "qcec_simulations": 16,
+    "qcec_threads": 1,
+    "witness_decisive_infidelity": 1e-06,
+    "witness_fidelity_abs_error": 1e-09,
+    "witness_norm": 1e-10,
+    "witness_output_norm": 1e-08,
+    "witness_output_vector_abs_error": 1e-09
+  },
+  "profile": "tii02.wp1b.offline/2-draft",
+  "publication_authorized": false,
+  "role_media": {
+    "direct_qcec": "application/json",
+    "emitted": "application/x-openqasm",
+    "emitted_projection": "application/x-openqasm",
+    "graph": "application/json",
+    "matrix_check": "application/json",
+    "observation": "application/json",
+    "resource_record": "application/json",
+    "score_check": "application/json",
+    "source": "application/x-openqasm",
+    "source_projection": "application/x-openqasm",
+    "wrapped_qcec": "application/json"
+  },
+  "role_order": {
+    "H256": [
+      "source",
+      "emitted",
+      "source_projection",
+      "emitted_projection",
+      "graph",
+      "direct_qcec",
+      "wrapped_qcec",
+      "matrix_check",
+      "resource_record",
+      "observation",
+      "score_check"
+    ],
+    "STATIC": [
+      "source",
+      "emitted",
+      "source_projection",
+      "emitted_projection",
+      "graph",
+      "direct_qcec",
+      "wrapped_qcec",
+      "matrix_check",
+      "resource_record"
+    ]
+  },
+  "score": {
+    "abs_error": 1e-10,
+    "case": "H256",
+    "counts": {
+      "0": 128,
+      "1": 128
+    },
+    "execution_asserted": false,
+    "metric": "squared-bhattacharyya-v1",
+    "probabilities": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "seed": 17,
+    "shots": 256,
+    "value": 1.0
+  }
+}

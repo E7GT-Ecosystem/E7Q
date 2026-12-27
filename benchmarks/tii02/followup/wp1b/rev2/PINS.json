@@ -1,0 +1,35 @@
+{
+  "status": "PROPOSED_EXACT_EDITION_PINS_NOT_CLEAN_HOST_VERIFIED",
+  "parent": "77a435942e6256d9d2b46edb573e8617796ad63d",
+  "kernel_existing": "fc4cdf95c6434e653efbe017587aab60b4b2a86c",
+  "python": "3.12.16",
+  "platform": "Linux x86_64",
+  "lock_path": "benchmarks/tii01/requirements-qedc.txt",
+  "lock_sha256": "bec2921ac4c72219119c0aab322440da53b6fb7f073a28cdb966535ef63a8e2b",
+  "versions": {
+    "jsonschema": "4.26.0",
+    "mqt.qcec": "3.9.0",
+    "mqt-core": "3.9.2",
+    "qiskit": "2.5.0",
+    "qiskit-aer": "0.18.4",
+    "numpy": "2.5.5",
+    "pyzx": "0.10.6"
+  },
+  "source_git_blobs": {
+    "benchmarks/tii01/requirements-qedc.txt": "af4dbf367d40610607cbc271aa137876e8d190ed",
+    "src/e7q/ir/conformance.py": "42449fba9d6bcea6f40bef0954cac76f7945fcb6",
+    "src/e7q/ir/semantic.py": "d06e058d48ea3acca4aef5853aa6474b00789470",
+    "src/e7q/ir/qcec_workflow.py": "e9608c85358ef205f7520b06e56da6f9aaeafb2c",
+    "src/e7q/ir/native_qcec_workflow.py": "7753a11af9b80206f1b9c0c954ad8d80e6add000",
+    "src/e7q/ir/qcec.py": "1630dafed407af257a06b1554ddfb7a4b476724a",
+    "src/e7q/ir/canonical.py": "051b386798eb127b6c7ab0804c9f6d151b529292",
+    "src/e7q/ir/receipt_binding.py": "c5d8776ed26342bf63f293a06064058c578d2980",
+    "src/e7q/ir/compiler_workflow.py": "682044b2baf6baeb9f8c483e2ceb1e66e3ec85e6",
+    "src/e7q/ir/legacy_receipt_workflow.py": "3db2ba02461ce5300c28d89e52268e691f835311",
+    "src/e7q/openqasm2.py": "a3c28f5936013c74bd0c7fca169f7605e64f68ee",
+    "docs/licensing/COMMERCIAL_POLICY.md": "f240406deb44caca98ae29eaa08f38f0a03e40dc",
+    "docs/KERNEL_ALIGNMENT.md": "7693eea48addcaf24ee49514dc2c92f00a324c7d",
+    "docs/e7q-ir/BUILD_PLAN.md": "12b73a6d73e15aa46c44556962585e516722d49c"
+  },
+  "limitations": "Exact version lock at parent; no wheel byte hashes, no fresh install or execution, QED-C not used by synthetic WP1-B offline fixtures. All dependency artifacts must be hash-pinned and independently reviewed before implementation test."
+}

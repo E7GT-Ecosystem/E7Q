@@ -1,0 +1,9 @@
+test_baseline_failure_retains_source_only (__main__.CaptureOrderTests.test_baseline_failure_retains_source_only) ... ok
+test_emitted_serialization_failure_preserves_baseline_metadata (__main__.CaptureOrderTests.test_emitted_serialization_failure_preserves_baseline_metadata) ... ok
+test_in_domain_score_retains_pair_and_does_not_admit (__main__.CaptureOrderTests.test_in_domain_score_retains_pair_and_does_not_admit) ... ok
+test_out_of_domain_retains_pair_before_score_fails (__main__.CaptureOrderTests.test_out_of_domain_retains_pair_before_score_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.015s
+
+OK

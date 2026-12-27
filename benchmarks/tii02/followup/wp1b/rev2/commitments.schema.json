@@ -1,0 +1,267 @@
+{
+  "$defs": {
+    "byteRef": {
+      "additionalProperties": false,
+      "properties": {
+        "length": {
+          "maximum": 1048576,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "media": {
+          "enum": [
+            "application/json",
+            "application/x-openqasm"
+          ]
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sha256",
+        "length",
+        "media"
+      ],
+      "type": "object"
+    },
+    "completion": {
+      "additionalProperties": false,
+      "properties": {
+        "cases": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "entries": {
+                "items": {
+                  "oneOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "ref": {
+                          "$ref": "#/$defs/byteRef"
+                        },
+                        "role": {
+                          "enum": [
+                            "source",
+                            "emitted",
+                            "source_projection",
+                            "emitted_projection",
+                            "graph",
+                            "direct_qcec",
+                            "wrapped_qcec",
+                            "matrix_check",
+                            "resource_record",
+                            "observation",
+                            "score_check"
+                          ]
+                        },
+                        "status": {
+                          "const": "PRESENT"
+                        }
+                      },
+                      "required": [
+                        "role",
+                        "status",
+                        "ref"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "reason": {
+                          "enum": [
+                            "NOT_CAPTURED",
+                            "BLOCKED",
+                            "UNSUPPORTED",
+                            "NOT_ASSESSED",
+                            "RESOURCE_REFUSED"
+                          ]
+                        },
+                        "role": {
+                          "enum": [
+                            "source",
+                            "emitted",
+                            "source_projection",
+                            "emitted_projection",
+                            "graph",
+                            "direct_qcec",
+                            "wrapped_qcec",
+                            "matrix_check",
+                            "resource_record",
+                            "observation",
+                            "score_check"
+                          ]
+                        },
+                        "status": {
+                          "const": "MISSING"
+                        }
+                      },
+                      "required": [
+                        "role",
+                        "status",
+                        "reason"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "maxItems": 11,
+                "minItems": 9,
+                "type": "array"
+              },
+              "id": {
+                "pattern": "^[A-Za-z0-9_-]{1,48}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "entries"
+            ],
+            "type": "object"
+          },
+          "maxItems": 4,
+          "minItems": 1,
+          "type": "array"
+        },
+        "custodian": {
+          "pattern": "^[A-Za-z0-9_-]{1,48}$",
+          "type": "string"
+        },
+        "kind": {
+          "const": "COMPLETION"
+        },
+        "nonce": {
+          "pattern": "^[0-9a-f]{32}$",
+          "type": "string"
+        },
+        "policy_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "request_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "version": {
+          "const": "2-draft"
+        }
+      },
+      "required": [
+        "kind",
+        "version",
+        "nonce",
+        "policy_sha256",
+        "request_sha256",
+        "custodian",
+        "cases"
+      ],
+      "type": "object"
+    },
+    "request": {
+      "additionalProperties": false,
+      "properties": {
+        "cases": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "claim": {
+                "enum": [
+                  "STATIC",
+                  "H256"
+                ]
+              },
+              "emitted": {
+                "$ref": "#/$defs/byteRef"
+              },
+              "id": {
+                "pattern": "^[A-Za-z0-9_-]{1,48}$",
+                "type": "string"
+              },
+              "roles": {
+                "items": {
+                  "enum": [
+                    "source",
+                    "emitted",
+                    "source_projection",
+                    "emitted_projection",
+                    "graph",
+                    "direct_qcec",
+                    "wrapped_qcec",
+                    "matrix_check",
+                    "resource_record",
+                    "observation",
+                    "score_check"
+                  ]
+                },
+                "maxItems": 11,
+                "minItems": 9,
+                "type": "array",
+                "uniqueItems": true
+              },
+              "source": {
+                "$ref": "#/$defs/byteRef"
+              }
+            },
+            "required": [
+              "id",
+              "claim",
+              "source",
+              "emitted",
+              "roles"
+            ],
+            "type": "object"
+          },
+          "maxItems": 4,
+          "minItems": 1,
+          "type": "array"
+        },
+        "custodian": {
+          "pattern": "^[A-Za-z0-9_-]{1,48}$",
+          "type": "string"
+        },
+        "kind": {
+          "const": "REQUEST"
+        },
+        "nonce": {
+          "pattern": "^[0-9a-f]{32}$",
+          "type": "string"
+        },
+        "policy_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "relying_party": {
+          "pattern": "^[A-Za-z0-9_-]{1,48}$",
+          "type": "string"
+        },
+        "version": {
+          "const": "2-draft"
+        }
+      },
+      "required": [
+        "kind",
+        "version",
+        "nonce",
+        "policy_sha256",
+        "relying_party",
+        "custodian",
+        "cases"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "urn:e7q:tii02:wp1b:commitments:2-draft",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/request"
+    },
+    {
+      "$ref": "#/$defs/completion"
+    }
+  ]
+}

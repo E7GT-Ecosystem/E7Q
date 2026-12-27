@@ -1,0 +1,42 @@
+{
+  "schema": "e7q-tii02-wp5-preflight/1",
+  "scope": "operator preparation only; no independent reproduction",
+  "kit_parent": "2440e9c1694e4233e4a99e32819f014476b027f2",
+  "historical": {
+    "head": "9c5e245a7ed9b5c44b4e456faacf893a5fbc4331",
+    "blobs": {
+      "benchmarks/tii01/requirements-qedc.txt": "af4dbf367d40610607cbc271aa137876e8d190ed",
+      "benchmarks/tii01/run.py": "92ce6c8f55214f4390a20a9a2d95447e749631a0",
+      "benchmarks/tii02/replay_phase1.py": "a166e6b20859237b5e3b7180bba64da488538d2c",
+      "benchmarks/tii02/run_overhead.py": "2d99e3d875e0e26b17ee240ef9b1f4f701936cf6",
+      "benchmarks/tii02/run_phase1.py": "ea384560729c3559634d5a073d214cd3a9f19837",
+      "benchmarks/tii02/followup/experiment.py": "48c8777c9553f084d8e00a93b7c96a4caba05cdc",
+      "benchmarks/tii02/followup/tamper.py": "f982298a86bcdaf81664710df77c7966942c274c",
+      "benchmarks/tii02/evidence/overhead-corrected.json.gz": "fda66707ae3bc26e5fea5278a278380992582f04"
+    }
+  },
+  "corrected": {
+    "head": "96822b5976bdce77a2751e344f8d393cd9606b5d",
+    "blobs": {
+      "benchmarks/tii01/requirements-qedc.txt": "af4dbf367d40610607cbc271aa137876e8d190ed",
+      "benchmarks/tii01/run.py": "92ce6c8f55214f4390a20a9a2d95447e749631a0",
+      "benchmarks/tii02/replay_phase1.py": "a166e6b20859237b5e3b7180bba64da488538d2c",
+      "benchmarks/tii02/run_overhead.py": "2d99e3d875e0e26b17ee240ef9b1f4f701936cf6",
+      "benchmarks/tii02/run_phase1.py": "ea384560729c3559634d5a073d214cd3a9f19837",
+      "benchmarks/tii02/followup/experiment.py": "fb16f6b660987e920101923cb1f1cdc8c5f8a5de",
+      "benchmarks/tii02/followup/tamper.py": "f982298a86bcdaf81664710df77c7966942c274c",
+      "benchmarks/tii02/followup/test_capture_order.py": "29fc76a3f37c386de64bafe55148d0cdeab205bb",
+      "benchmarks/tii02/evidence/overhead-corrected.json.gz": "fda66707ae3bc26e5fea5278a278380992582f04"
+    }
+  },
+  "qedc_head": "8e010fecf3e03ca8056c554a5a38ca7a49d0e7b3",
+  "qedc_version": "2.0.11",
+  "python": "3.12.16",
+  "lock_path": "benchmarks/tii01/requirements-qedc.txt",
+  "lock_sha256": "bec2921ac4c72219119c0aab322440da53b6fb7f073a28cdb966535ef63a8e2b",
+  "prior_path": "benchmarks/tii02/evidence/overhead-corrected.json.gz",
+  "prior_gzip_sha256": "7cd98d09ab6dce155a2bfb51907394aef4763ecf7316aae9d566085c02ef3824",
+  "prior_raw_sha256": "ed8f0f417ea13d61ccb64e480e869b4e02ed5713b203da0d70223451120ef582",
+  "limits_note": "original 90/240 s command caps and 5 s kill grace preserved; corrected capture test separately 90 s; runner internal limits unchanged",
+  "versions_pin_note": "version lock, not hash-locked wheels; no clean external install verified"
+}
