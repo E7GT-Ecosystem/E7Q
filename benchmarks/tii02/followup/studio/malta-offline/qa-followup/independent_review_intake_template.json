@@ -1,0 +1,48 @@
+{
+  "schema": "e7q-independent-review-intake/proposed-v0.1",
+  "status": "UNFILLED_TEMPLATE_NOT_EVIDENCE",
+  "scope": "issue #109 independent institutional human delivery rehearsal, not WP2-B, WP5 or browser smoke",
+  "coordinator": {
+    "role_identifier_private": null,
+    "affiliation": null,
+    "implementation_or_evidence_authorship": null,
+    "financial_or_ownership_interest": null,
+    "prior_exposure": null,
+    "conflicts_and_mitigation": null,
+    "consent_and_availability": null,
+    "independence_determination": "NOT_ESTABLISHED"
+  },
+  "reviewer_slots": [
+    {"role_identifier_private": null, "expertise": null, "affiliation": null, "authorship": null, "financial_interest": null, "prior_exposure": null, "conflicts": null, "consent": null, "independence_determination": "NOT_ESTABLISHED"},
+    {"role_identifier_private": null, "expertise": null, "affiliation": null, "authorship": null, "financial_interest": null, "prior_exposure": null, "conflicts": null, "consent": null, "independence_determination": "NOT_ESTABLISHED"}
+  ],
+  "coordinator_only_before_trial": {
+    "version_and_protocol_commit": null,
+    "heldout_corpus_sha256": null,
+    "private_answer_key_sha256": null,
+    "rubric_sha256": null,
+    "randomised_assignment_sha256": null,
+    "lawful_data_and_scope_approval": null,
+    "freeze_utc": null,
+    "response_lock_utc": null
+  },
+  "reviewer_response_fields_to_freeze": [
+    "case_id", "inventory_reconciliation", "original_and_projection_reference_and_digest",
+    "edition_criterion_mapping", "missing_or_conflicting_evidence", "independent_outcome_axes",
+    "eligible_or_withhold_and_reason", "executive_and_technical_handover",
+    "confidence_or_abstention", "external_help_and_interruptions", "start_end_utc", "active_minutes"
+  ],
+  "protocol_thresholds_unchanged": {
+    "case_accounting_per_reviewer": "12/12",
+    "unsupported_admissions": 0,
+    "minimum_correct_decisions": "11/12",
+    "minimum_reconstruction_field_accuracy": 0.9,
+    "blocking_gaps": "all surfaced",
+    "handover": "no unexplained omissions",
+    "time": "measure, not SLA"
+  },
+  "public_return": "Only consented nonconfidential willingness or decline, role/conflict disclosure, aggregate hashes and reviewed results; no confidential corpus, key or individual response data.",
+  "trial_status": "BLOCKED_UNVERIFIED",
+  "responses_collected": 0,
+  "independent_outcomes": null
+}
