@@ -1,0 +1,24 @@
+PASS historical cohort 12, 44 commitments, 10 observation gaps, 11 domain unknown, 1 blocked, 9/3 historical decisions, 0 new authority
+PASS altered bytes
+PASS forged digest
+PASS wrong declared size
+PASS role swap duplicating role
+PASS missing original role
+PASS format conflation
+PASS missing case
+PASS unexpected case
+PASS duplicate case
+PASS duplicate expected ID
+PASS missing observation shots
+PASS counts and shots disagree
+PASS score outside range
+PASS declared outside limit
+PASS valid-looking declared counts not verified
+PASS forged authority and historical decision ignored
+PASS checker disagreement not semantic refutation
+PASS coordinated byte replacement and rehash can pass self-digest not authenticate
+PASS malformed JSON rejected
+PASS unsupported schema rejected
+PASS oversize rejected
+PASS 13 expected and actual cases rejected
+TOTAL 23 PASS
