@@ -1,0 +1,32 @@
+const assert=require('node:assert/strict'),fs=require('fs'),{inspect,LIMIT}=require('./engine');
+const raw=fs.readFileSync(__dirname+'/historical.json','utf8');
+const fixture=()=>JSON.parse(raw);
+let count=0; const test=async(name,fn)=>{await fn();count++;console.log('PASS '+name)};
+async function main(){
+ await test('historical cohort 12, 44 commitments, 10 observation gaps, 11 domain unknown, 1 blocked, 9/3 historical decisions, 0 new authority',async()=>{let r=await inspect(raw,true);assert.deepEqual(r.summary,{rows:12,matched:44,mismatched:0,observation_gaps:10,observation_inconsistent:0,domain_unverified:11,domain_outside:1,historical_admitted:9,historical_withheld:3,new_authorizations:0});assert.equal(r.inventory_issues.length,0);assert(r.cases.every(c=>c.new_claim==='WITHHELD'))});
+ const mutation=async(name,change,check)=>test(name,async()=>{let p=fixture();change(p);let r=await inspect(JSON.stringify(p));assert(r.cases.every(c=>c.new_claim==='WITHHELD'));assert.equal(r.summary.new_authorizations,0);assert.equal(r.summary.historical_admitted,0);assert(check(r))});
+ await mutation('altered bytes',p=>p.cases[0].artifacts[0].b64='AAAA',r=>r.cases[0].integrity==='MISMATCH');
+ await mutation('forged digest',p=>p.cases[0].artifacts[0].sha256='0'.repeat(64),r=>r.summary.mismatched===1);
+ await mutation('wrong declared size',p=>p.cases[0].artifacts[0].size_bytes++,r=>r.summary.mismatched===1);
+ await mutation('role swap duplicating role',p=>p.cases[0].artifacts[0].role='emitted_original',r=>r.cases[0].integrity==='MISMATCH');
+ await mutation('missing original role',p=>p.cases[0].artifacts.shift(),r=>r.cases[0].checks.length===3&&r.cases[0].gaps.some(g=>g.detail==='Missing source_original'));
+ await mutation('format conflation',p=>p.cases[0].artifacts[0].format='OpenQASM 2',r=>r.summary.mismatched===1);
+ await mutation('missing case',p=>p.cases.pop(),r=>r.inventory_issues.some(x=>x.startsWith('MISSING_CASE')));
+ await mutation('unexpected case',p=>p.cases[0].id='unplanned',r=>r.inventory_issues.some(x=>x.startsWith('UNEXPECTED_CASE')));
+ await mutation('duplicate case',p=>p.cases[1].id=p.cases[0].id,r=>r.inventory_issues.some(x=>x.startsWith('DUPLICATE_CASE')));
+ await mutation('duplicate expected ID',p=>p.expected_case_ids[1]=p.expected_case_ids[0],r=>r.inventory_issues.includes('DUPLICATE_EXPECTED_ID'));
+ await mutation('missing observation shots',p=>delete p.cases[0].observation.shots,r=>r.cases[0].observation==='INCOMPLETE');
+ await mutation('counts and shots disagree',p=>p.cases[0].observation.shots++,r=>r.cases[0].observation==='INCONSISTENT');
+ await mutation('score outside range',p=>p.cases[0].observation.score=1.5,r=>r.cases[0].observation==='INCONSISTENT');
+ await mutation('declared outside limit',p=>Object.assign(p.cases[0].domain,{source_qubits:5,emitted_qubits:5,source_ops:20,emitted_ops:20}),r=>r.cases[0].domain==='DECLARED_OUT_OF_DOMAIN');
+ await mutation('valid-looking declared counts not verified',p=>Object.assign(p.cases[0].domain,{source_ops:15,emitted_ops:13}),r=>r.cases[0].domain==='UNVERIFIED');
+ await mutation('forged authority and historical decision ignored',p=>{p.commitments={request:'approved',completion:'approved'};p.cases[0].authority='APPROVED';p.cases[0].recorded.disposition='ADMITTED'},r=>r.cases[0].authority==='BLOCKED'&&r.cases[0].historical_disposition===null);
+ await mutation('checker disagreement not semantic refutation',p=>p.cases[0].semantic.direct='FAIL',r=>r.cases[0].recorded_semantics==='RECORDED_UNDETERMINED');
+ await test('coordinated byte replacement and rehash can pass self-digest not authenticate',async()=>{let p=fixture(),a=p.cases[0].artifacts[0];a.b64='AAAA';a.size_bytes=3;a.sha256=require('crypto').createHash('sha256').update(Buffer.from(a.b64,'base64')).digest('hex');let r=await inspect(JSON.stringify(p));assert.equal(r.cases[0].checks[0].status,'MATCH');assert.equal(r.cases[0].new_claim,'WITHHELD')});
+ await test('malformed JSON rejected',()=>assert.rejects(inspect('{'),/Malformed/));
+ await test('unsupported schema rejected',()=>assert.rejects(inspect('{}'),/envelope/));
+ await test('oversize rejected',()=>assert.rejects(inspect('x'.repeat(LIMIT+1)),/limit/));
+ await test('13 expected and actual cases rejected',()=>{let p=fixture();p.expected_case_ids.push('extra');p.cases.push(p.cases[0]);return assert.rejects(inspect(JSON.stringify(p)),/envelope/)});
+ console.log('TOTAL '+count+' PASS');
+}
+main().catch(e=>{console.error(e);process.exit(1)});
