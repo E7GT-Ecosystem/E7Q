@@ -1,0 +1,121 @@
+{
+  "schema": "e7q-browser-qa-receipt/v0.2",
+  "artifact_source_commit": "c78c084e49138e8857fac810cdc15923e5ac6d03",
+  "scope": "public demo file UI only; not quantum semantics, independent human utility or OS-level network isolation",
+  "started_utc": "2026-12-28T12:03:40.450Z",
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "os_release": "6.18.64",
+  "input_checks": [
+    {
+      "name": "E7Q_Offline_Intake_Studio.html",
+      "expected": "0115a3d032898cb359dcae5ee7589f56b2032b075421c4338933d5f6a72e29c6",
+      "actual": "0115a3d032898cb359dcae5ee7589f56b2032b075421c4338933d5f6a72e29c6",
+      "bytes": 230664,
+      "match": true
+    },
+    {
+      "name": "historical.json",
+      "expected": "ddbb327cbffc09be3791a0ef66b85dba067c610a710569f50d5ca335e832ceb0",
+      "actual": "ddbb327cbffc09be3791a0ef66b85dba067c610a710569f50d5ca335e832ceb0",
+      "bytes": 207577,
+      "match": true
+    },
+    {
+      "name": "test_browser.js",
+      "expected": "1427b1399a54c835cbdf2e50e9f25ea16af92f2d4f5cdcb0ee81bb9be876b9c3",
+      "actual": "1427b1399a54c835cbdf2e50e9f25ea16af92f2d4f5cdcb0ee81bb9be876b9c3",
+      "bytes": 5709,
+      "match": true
+    }
+  ],
+  "runner_sha256": "5771b65b8435d38ce728ae669d729cb1b74b13f84bc9efd2b259f9b2fe33f003",
+  "playwright_version": "1.62.1",
+  "browser_version": null,
+  "offline_context": true,
+  "os_network_isolation": "operator must separately establish; not measured by runner",
+  "chromium_sandbox_requested": true,
+  "status": "BLOCKED_UNVERIFIED",
+  "controls": [
+    {
+      "name": "historical 12/44/10/0",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "desktop no overflow",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "viewport 320",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "viewport 390",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "viewport 768",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "executive HTML download",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "technical HTML download",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "technical JSON download",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "blocked case details",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "altered byte mismatch",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "missing shots",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "out of domain",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "untrusted import no authority",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "malformed input reset",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "clear reset",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "keyboard focus and status",
+      "status": "NOT_RUN"
+    },
+    {
+      "name": "no HTTP requests or page errors",
+      "status": "NOT_RUN"
+    }
+  ],
+  "observed_http_requests": [],
+  "page_errors": [],
+  "downloads": [],
+  "screenshots": [],
+  "new_claim_authorizations": null,
+  "browser_selection": "Playwright bundled executable",
+  "reason": "preflight: approved Chromium executable missing or not executable",
+  "finished_utc": "2026-12-28T12:03:40.933Z",
+  "total_pass": 0,
+  "total_fail": 0,
+  "total_not_run": 17
+}
