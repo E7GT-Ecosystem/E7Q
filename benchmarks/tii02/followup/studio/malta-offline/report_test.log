@@ -1,0 +1,1 @@
+PASS report generation: executive HTML, technical HTML, technical JSON; actual generated JS in DOM stub; source hash match, escaping, corruption and stale-report reset. Not browser download/layout QA.
