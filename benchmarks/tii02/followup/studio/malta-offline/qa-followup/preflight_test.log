@@ -1,0 +1,8 @@
+PASS pinned original artifact bytes
+PASS altered fixture rejected
+PASS missing baseline harness rejected
+PASS missing executable detected
+PASS missing output rejected
+PASS unknown option rejected
+PASS default receipt is blocked, no invented result
+TOTAL 7 PASS (preflight controls only; no browser).
