@@ -1,0 +1,1 @@
+BLOCKED_BROWSER_BINARY: Playwright launch exited 127; /usr/bin/chromium wrapper could not execute /usr/lib/chromium/chromium. No browser tests ran. Default Playwright cache binary absent.
