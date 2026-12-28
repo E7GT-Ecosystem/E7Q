@@ -1,0 +1,213 @@
+{
+  "scope": "historical field presence only; NOT schema/semantic/authority verification",
+  "cases": 12,
+  "observation_gaps": 10,
+  "semantic_field_gaps": 1,
+  "domain": {
+    "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED": 11,
+    "RECORDED_OUT_OF_DOMAIN": 1
+  },
+  "new_claims": {
+    "WITHHELD": 12
+  },
+  "rows": [
+    {
+      "id": "quops-br-s2-d2-L2",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [],
+      "missing_semantic_fields": [],
+      "domain": "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "ADMITTED"
+    },
+    {
+      "id": "quops-rr-s2-d2-L2",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [],
+      "missing_semantic_fields": [],
+      "domain": "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "WITHHELD"
+    },
+    {
+      "id": "ae-c3-a0.75-L2",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [
+        "counts",
+        "shots",
+        "seed_simulator",
+        "parameters",
+        "baseline_console",
+        "baseline_seconds",
+        "score"
+      ],
+      "missing_semantic_fields": [
+        "source",
+        "emitted",
+        "projection",
+        "mapping",
+        "oracle",
+        "transpile_options"
+      ],
+      "domain": "RECORDED_OUT_OF_DOMAIN",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "WITHHELD"
+    },
+    {
+      "id": "quops-c1_m1_br-s1-L1-r1",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [
+        "counts",
+        "shots",
+        "seed_simulator",
+        "parameters",
+        "baseline_console",
+        "baseline_seconds"
+      ],
+      "missing_semantic_fields": [],
+      "domain": "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "ADMITTED"
+    },
+    {
+      "id": "quops-c1_m1_br-s1-L2-r1",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [
+        "counts",
+        "shots",
+        "seed_simulator",
+        "parameters",
+        "baseline_console",
+        "baseline_seconds"
+      ],
+      "missing_semantic_fields": [],
+      "domain": "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "ADMITTED"
+    },
+    {
+      "id": "quops-c1_m1_rr-s1-L1-r1",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [
+        "counts",
+        "shots",
+        "seed_simulator",
+        "parameters",
+        "baseline_console",
+        "baseline_seconds"
+      ],
+      "missing_semantic_fields": [],
+      "domain": "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "ADMITTED"
+    },
+    {
+      "id": "quops-c1_m1_rr-s1-L2-r1",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [
+        "counts",
+        "shots",
+        "seed_simulator",
+        "parameters",
+        "baseline_console",
+        "baseline_seconds"
+      ],
+      "missing_semantic_fields": [],
+      "domain": "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "ADMITTED"
+    },
+    {
+      "id": "grover-1-L1-r1",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [
+        "counts",
+        "shots",
+        "seed_simulator",
+        "parameters",
+        "baseline_console",
+        "baseline_seconds"
+      ],
+      "missing_semantic_fields": [],
+      "domain": "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "ADMITTED"
+    },
+    {
+      "id": "grover-1-L2-r1",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [
+        "counts",
+        "shots",
+        "seed_simulator",
+        "parameters",
+        "baseline_console",
+        "baseline_seconds"
+      ],
+      "missing_semantic_fields": [],
+      "domain": "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "ADMITTED"
+    },
+    {
+      "id": "ae-0.25-L1-r1",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [
+        "counts",
+        "shots",
+        "seed_simulator",
+        "parameters",
+        "baseline_console",
+        "baseline_seconds"
+      ],
+      "missing_semantic_fields": [],
+      "domain": "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "ADMITTED"
+    },
+    {
+      "id": "ae-0.25-L2-r1",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [
+        "counts",
+        "shots",
+        "seed_simulator",
+        "parameters",
+        "baseline_console",
+        "baseline_seconds"
+      ],
+      "missing_semantic_fields": [],
+      "domain": "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "WITHHELD"
+    },
+    {
+      "id": "quops-c1_m1_br-s1-L1-r2",
+      "integrity": "AVAILABLE_CHECKS_MATCH",
+      "missing_observation_fields": [
+        "counts",
+        "shots",
+        "seed_simulator",
+        "parameters",
+        "baseline_console",
+        "baseline_seconds"
+      ],
+      "missing_semantic_fields": [],
+      "domain": "OP_CEILING_NOT_INDEPENDENTLY_RECOMPUTED",
+      "authority": "AUTHORITY_BLOCKED",
+      "new_claim": "WITHHELD",
+      "historical_disposition": "ADMITTED"
+    }
+  ]
+}
