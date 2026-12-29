@@ -6,11 +6,15 @@ Builder: Codex; owner direction 2026-12-29; issue #113. Isolated branch from `81
 
 | Edition | Role |
 |---|---|
-| v0.15/MSC1 `2cba2045bb22036ce489083a5ac853a9d867eb21` | Experimental planning and selected profile source; canonical file SHA-256 `5b1e9913cf24b80612f81014b8cc7efc7574d43402a2a188a17daa096c0c621a` (owner-supplied bytes verified) |
-| v0.12.1/RGP2 `fc4cdf95c6434e653efbe017587aab60b4b2a86c` | Current architecture/adoption pin, unchanged |
+| v0.15/MSC1 `2cba2045bb22036ce489083a5ac853a9d867eb21` | Governing kernel for all new Q15/E7Q architecture and selected profile work (owner decision 2026-12-29); canonical file SHA-256 `5b1e9913cf24b80612f81014b8cc7efc7574d43402a2a188a17daa096c0c621a` (owner-supplied bytes verified) |
+| v0.12.1/RGP2 `fc4cdf95c6434e653efbe017587aab60b4b2a86c` | Historical implemented architecture/adoption pin retained for existing artifacts only; not governing new Q15 work |
 | v0.11-UC5 `4eb9c49082ab89a423de66f17229c2feeb7b3f0e` | Legacy compatibility, unchanged |
 
 Reconcile #77/#89/#90 planning only; #84 finite Q-A3 and #88 supplied-receipt Q-A4 are merged bounded slices. Q-A4 is not RGP/0.2. #79/#92 finite Joint pilot and #81 exact-qubit adapter remain separate and unmerged. Retain all native/IR/API/identity/F0–F2/evidence/provider contracts; adapt only through new detached, versioned interfaces. No replacement or retirement. Optional profiles need separate selected-domain conformance. The canonical source itself has open completion obligations. No full v0.15 claim.
+
+## Owner-approved governing-kernel transition (2026-12-29)
+
+**E7G-T v0.15/MSC1 governs new E7Q architecture and Q15 implementation decisions on this isolated branch.** Older pins govern only interpretation and exact replay of existing versioned artifacts, not new design. The selected REC/0.1 and MSC/0.1 profiles must be checked against their definitions, with subset exclusions and failed gates explicit. A governance decision does not establish profile conformance or migrate stored semantics. The release/main branch and independent workstreams are untouched; no merge or deployment. Any conflicting older guidance is historical within Q15. Existing A/B, rights, compatibility and validation gates remain in force.
 
 ## Gates, sequencing and scope
 
