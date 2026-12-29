@@ -1,0 +1,4 @@
+# Q15 real-evidence request commitment (before native execution)
+
+Protocol commit `796f48c1d0b751cd2d806fd83f919a23165d8bfd`.
+Request inventory SHA-256 `d73ac9c7da8947ea75b380730be93b326722bfb14fae1e1c5a0a647bf9fae942` (four ordered requests). Seven public engine/notice/input blobs individually checked against `81ff7fb01745450ee533bbebdfd203ab691d5001`; engine blob manifest SHA-256 `16eb43e6fbf69b3a4ab53bf3ddb8bc58b618e5de64c48de9a4262e0280cfde88`. Original repository direct and optimized example bytes; locally authored Z control. Input SHA-256 in order: direct `348242eafe20b2432664f5f50f0b042607aef18275b44a88e1203c3c207392b4`, optimized `75fef4a31c7c4606680e3b47c120e0f09ec05f4fb42471e84f2b697306f1b4db`, phase `98fbe76244311f63e4a205cabd0f54c733947a0f30382662e4da60ac70cbbf3e`. No native comparisons executed when recorded. No authentication or third-party custody implied.
