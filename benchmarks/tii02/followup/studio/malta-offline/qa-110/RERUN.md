@@ -14,7 +14,7 @@ Reconstruct from the exact artifact commit, using the existing `python build.py`
 
 | File | SHA-256 |
 |---|---|
-| index.template.html | fadf18cc13332b5c662b45e33ad1c34277af8677814a777f6442500e1c0ef58b |
+| index.template.html | fafd18cc13332b5c662b45e33ad1c34277af8677814a777f6442500e1c0ef58b |
 | E7Q_Offline_Intake_Studio.html | 3e82a69f2bc9185145598ea66a724d173de3d5b1cb58f0c2dcb96b399569a6d5 |
 | historical.json | ddbb327cbffc09be3791a0ef66b85dba067c610a710569f50d5ca335e832ceb0 |
 | engine.js | 396db2d868c13827220c519a6c80bcad618513e1d90b9112ebdb1555b88f0838 |
